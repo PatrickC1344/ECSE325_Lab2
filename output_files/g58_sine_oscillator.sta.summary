@@ -1,0 +1,53 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'CLK'
+Slack : -2.017
+TNS   : -282.837
+
+Type  : Slow 1100mV 85C Model Hold 'CLK'
+Slack : 0.320
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -3.000
+TNS   : -389.398
+
+Type  : Slow 1100mV 0C Model Setup 'CLK'
+Slack : -1.964
+TNS   : -288.011
+
+Type  : Slow 1100mV 0C Model Hold 'CLK'
+Slack : 0.206
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -3.000
+TNS   : -394.559
+
+Type  : Fast 1100mV 85C Model Setup 'CLK'
+Slack : -1.678
+TNS   : -136.651
+
+Type  : Fast 1100mV 85C Model Hold 'CLK'
+Slack : 0.205
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -2.225
+TNS   : -242.660
+
+Type  : Fast 1100mV 0C Model Setup 'CLK'
+Slack : -1.746
+TNS   : -130.387
+
+Type  : Fast 1100mV 0C Model Hold 'CLK'
+Slack : 0.136
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -2.225
+TNS   : -242.789
+
+------------------------------------------------------------
