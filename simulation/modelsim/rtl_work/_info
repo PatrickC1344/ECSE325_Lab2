@@ -9,7 +9,7 @@ z2
 cModel Technology
 Z0 dC:/Users/patri/Desktop/ECSE325/Lab2/simulation/modelsim
 Eg58_sine_oscillator
-Z1 w1771654805
+Z1 w1771886825
 Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
 Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
 Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
@@ -22,9 +22,9 @@ V9_YA6z^:Im7P8Z4F3U21O3
 !s100 8b?W7eS4VO2C[OJhodW]W0
 Z7 OV;C;10.5b;63
 31
-Z8 !s110 1771878221
+Z8 !s110 1771890054
 !i10b 1
-Z9 !s108 1771878221.000000
+Z9 !s108 1771890054.000000
 Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/patri/Desktop/ECSE325/Lab2/g58_sine_oscillator.vhd|
 Z11 !s107 C:/Users/patri/Desktop/ECSE325/Lab2/g58_sine_oscillator.vhd|
 !i113 1
@@ -35,10 +35,10 @@ R2
 R3
 R4
 DEx4 work 19 g58_sine_oscillator 0 22 9_YA6z^:Im7P8Z4F3U21O3
-l32
+l18
 L15
-V2L@ZM:geQDNoJT[`G[DI53
-!s100 Fog6Pg4iC=U;:LO;[AJ5h3
+V=c2LiV4:o1^:QjWXAkSQC2
+!s100 Y?2EWI`ECgcNc6X`FFC[z1
 R7
 31
 R8
@@ -50,7 +50,7 @@ R11
 R12
 R13
 Etestbench
-Z14 w1771876720
+Z14 w1771890033
 R2
 R3
 R4
@@ -76,10 +76,10 @@ R2
 R3
 R4
 DEx4 work 9 testbench 0 22 ]kGdGjI7=0X]i4Ob>40W<0
-l28
+l26
 L8
-V]klX8aTjWa9l7S>3?7g6>1
-!s100 hI<72R5V;C@2]oGJgM`gm2
+VWHIM@:SRJh]i=WKm>M@Xb2
+!s100 V<M<9G:g;eJaAj;lA=B4^1
 R7
 31
 R8

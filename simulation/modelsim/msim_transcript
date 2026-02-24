@@ -12,7 +12,7 @@
 # 
 # vcom -93 -work work {C:/Users/patri/Desktop/ECSE325/Lab2/g58_sine_oscillator.vhd}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 15:23:41 on Feb 23,2026
+# Start time: 18:40:54 on Feb 23,2026
 # vcom -reportprogress 300 -93 -work work C:/Users/patri/Desktop/ECSE325/Lab2/g58_sine_oscillator.vhd 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -20,12 +20,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity g58_sine_oscillator
 # -- Compiling architecture behavioral of g58_sine_oscillator
-# End time: 15:23:41 on Feb 23,2026, Elapsed time: 0:00:00
+# End time: 18:40:54 on Feb 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vcom -93 -work work {C:/Users/patri/Desktop/ECSE325/Lab2/sine_oscillator_tb.vhd}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 15:23:41 on Feb 23,2026
+# Start time: 18:40:54 on Feb 23,2026
 # vcom -reportprogress 300 -93 -work work C:/Users/patri/Desktop/ECSE325/Lab2/sine_oscillator_tb.vhd 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -33,12 +33,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity testbench
 # -- Compiling architecture tb of testbench
-# End time: 15:23:41 on Feb 23,2026, Elapsed time: 0:00:00
+# End time: 18:40:54 on Feb 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cyclonev -L rtl_work -L work -voptargs="+acc"  testbench
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cyclonev -L rtl_work -L work -voptargs=""+acc"" testbench 
-# Start time: 15:23:41 on Feb 23,2026
+# Start time: 18:40:54 on Feb 23,2026
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -52,9 +52,11 @@
 # view signals
 # .main_pane.objects.interior.cs.body.tree
 # run -all
-# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
-#    Time: 15 ns  Iteration: 2  Instance: /testbench
-# ** Error: ERROR: During reset, Sine/Cosine not at required reset values.
-#    Time: 15 ns  Iteration: 2  Instance: /testbench
-# End time: 15:24:25 on Feb 23,2026, Elapsed time: 0:00:44
-# Errors: 1, Warnings: 1
+# ** Error: Assertion violation.
+#    Time: 145 ns  Iteration: 1  Instance: /testbench
+restart
+run
+# ** Error: Assertion violation.
+#    Time: 145 ns  Iteration: 1  Instance: /testbench
+# End time: 19:33:38 on Feb 23,2026, Elapsed time: 0:52:44
+# Errors: 2, Warnings: 0
